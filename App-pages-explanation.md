@@ -1,4 +1,4 @@
-About tool
+About app
 
 Auth
 
