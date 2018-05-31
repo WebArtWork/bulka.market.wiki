@@ -1,8 +1,1 @@
-About app
-
-Auth
-
-Projects
-
-Pages
-
+The site of the supermarket BULKA. This site is designed to help customers. On the main page of the site the list of nearest supermarkets. Also on the site there is a map showing how you can go to the selected market. Sales Today page, which show products with previous price, today price.
