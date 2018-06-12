@@ -1,4 +1,4 @@
 Welcome to the bulka.market wiki!
 * [App pages explanation](https://github.com/WebArtWork/bulka.market/wiki/App-pages-explanation)
-* [Logo, Favicon, Sticker](https://github.com/WebArtWork/bulka.market/wiki/Logo,-Favicon)
+* [Logo, Favicon](https://github.com/WebArtWork/bulka.market/wiki/Logo,-Favicon)
 * [Mocks of pages](https://github.com/WebArtWork/bulka.market/wiki/Mocks-of-pages)
